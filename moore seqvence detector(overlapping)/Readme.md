@@ -1,4 +1,4 @@
-# Moore FSM: `1110` Sequence Detector (SystemVerilog)
+# Moore FSM: `1110` Sequence Detector
 
 RTL design and functional verification of a **Moore Finite State Machine** implemented in **SystemVerilog (`.sv`)** to detect the serial bit sequence **`1110`**, simulated and verified on **EDA Playground**.
 
@@ -30,7 +30,7 @@ In a **Moore FSM**, the output depends **strictly on the current state**. Becaus
 
 Verified on **EDA Playground** using **EPWave**:
 
-![Moore 1110 Sequence Detector Waveform](./moore seqvence detector(overlapping)/waveform.png)
+![Moore 1110 Sequence Detector Waveform](./waveform.png)
 
 ### Key Waveform Observations
 * When the input `din` receives `1 -> 1 -> 1 -> 0` across four consecutive clock edges, the FSM transitions `S0 -> S1 -> S2 -> S3 -> S4`.
