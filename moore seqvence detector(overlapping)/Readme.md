@@ -30,7 +30,7 @@ In a **Moore FSM**, the output depends **strictly on the current state**. Becaus
 
 Verified on **EDA Playground** using **EPWave**:
 
-![Moore 1110 Sequence Detector Waveform](./images/moore_1110_waveform.png)
+![Moore 1110 Sequence Detector Waveform](./images/waveform.png)
 
 ### Key Waveform Observations
 * When the input `din` receives `1 -> 1 -> 1 -> 0` across four consecutive clock edges, the FSM transitions `S0 -> S1 -> S2 -> S3 -> S4`.
